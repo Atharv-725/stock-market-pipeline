@@ -1,0 +1,7 @@
+kafka-python
+yfinance
+psycopg2-binary
+streamlit
+plotly
+pandas
+python-dotenv
